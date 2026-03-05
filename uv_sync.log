@@ -1,0 +1,390 @@
+DEBUG uv 0.10.1
+DEBUG Acquired shared lock for `/home/priyanshu/.cache/uv`
+DEBUG Found project root: `/home/priyanshu/projects/vt/backend`
+DEBUG No workspace root found, using project root
+DEBUG Acquired exclusive lock for `/home/priyanshu/projects/vt/backend`
+DEBUG Reading Python requests from version file at `/home/priyanshu/projects/vt/backend/.python-version`
+DEBUG Using Python request `3.13` from version file at `.python-version`
+DEBUG Checking for Python environment at: `.venv`
+DEBUG The project environment's Python version satisfies the request: `Python 3.13`
+DEBUG Released lock at `/tmp/uv-e31c02d61752fce0.lock`
+DEBUG Acquired exclusive lock for `.venv`
+DEBUG Using request connect timeout of 10s and read timeout of 30s
+DEBUG Found static `pyproject.toml` for: vt-backend @ file:///home/priyanshu/projects/vt/backend
+DEBUG No workspace root found, using project root
+DEBUG Existing `uv.lock` satisfies workspace requirements
+Resolved 60 packages in 1ms
+DEBUG Using request connect timeout of 10s and read timeout of 30s
+DEBUG Computed cache info: Timestamp(SystemTime { tv_sec: 1772194124, tv_nsec: 142231005 }), None, None, {}, {"src": None}. Most recently modified: pyproject.toml
+DEBUG Identified uncached distribution: vt-backend @ file:///home/priyanshu/projects/vt/backend
+DEBUG Registry requirement already cached: alembic==1.18.4
+DEBUG Registry requirement already cached: boto3==1.34.14
+DEBUG Registry requirement already cached: celery==5.3.6
+DEBUG Registry requirement already cached: cloudinary==1.44.1
+DEBUG Registry requirement already cached: fastapi==0.133.1
+DEBUG Registry requirement already cached: gunicorn==21.2.0
+DEBUG Registry requirement already cached: httpx==0.25.2
+DEBUG Identified uncached distribution: numpy==2.4.2
+DEBUG Identified uncached distribution: opencv-python-headless==4.13.0.92
+DEBUG Registry requirement already cached: pillow==12.1.1
+DEBUG Registry requirement already cached: psycopg==3.3.3
+DEBUG Registry requirement already cached: pydantic==2.12.5
+DEBUG Registry requirement already cached: pydantic-settings==2.13.1
+DEBUG Registry requirement already cached: pytest==9.0.2
+DEBUG Registry requirement already cached: python-dotenv==1.0.0
+DEBUG Registry requirement already cached: python-multipart==0.0.6
+DEBUG Registry requirement already cached: redis==5.0.1
+DEBUG Registry requirement already cached: requests==2.32.5
+DEBUG Identified uncached distribution: sqlalchemy==2.0.47
+DEBUG Registry requirement already cached: uvicorn==0.41.0
+DEBUG Registry requirement already cached: mako==1.3.10
+DEBUG Registry requirement already cached: typing-extensions==4.15.0
+DEBUG Identified uncached distribution: botocore==1.34.162
+DEBUG Registry requirement already cached: jmespath==1.1.0
+DEBUG Registry requirement already cached: s3transfer==0.10.4
+DEBUG Registry requirement already cached: billiard==4.2.4
+DEBUG Registry requirement already cached: click==8.3.1
+DEBUG Registry requirement already cached: click-didyoumean==0.3.1
+DEBUG Registry requirement already cached: click-plugins==1.1.1.2
+DEBUG Registry requirement already cached: click-repl==0.3.0
+DEBUG Registry requirement already cached: kombu==5.6.2
+DEBUG Registry requirement already cached: python-dateutil==2.9.0.post0
+DEBUG Registry requirement already cached: tzdata==2025.3
+DEBUG Registry requirement already cached: vine==5.1.0
+DEBUG Registry requirement already cached: certifi==2026.2.25
+DEBUG Registry requirement already cached: six==1.17.0
+DEBUG Registry requirement already cached: urllib3==2.6.3
+DEBUG Registry requirement already cached: annotated-doc==0.0.4
+DEBUG Registry requirement already cached: starlette==0.52.1
+DEBUG Registry requirement already cached: typing-inspection==0.4.2
+DEBUG Registry requirement already cached: packaging==26.0
+DEBUG Registry requirement already cached: anyio==4.12.1
+DEBUG Registry requirement already cached: httpcore==1.0.9
+DEBUG Registry requirement already cached: idna==3.11
+DEBUG Registry requirement already cached: sniffio==1.3.1
+DEBUG Identified uncached distribution: psycopg-binary==3.3.3
+DEBUG Registry requirement already cached: annotated-types==0.7.0
+DEBUG Registry requirement already cached: pydantic-core==2.41.5
+DEBUG Registry requirement already cached: iniconfig==2.3.0
+DEBUG Registry requirement already cached: pluggy==1.6.0
+DEBUG Identified uncached distribution: pygments==2.19.2
+DEBUG Registry requirement already cached: charset-normalizer==3.4.4
+DEBUG Identified uncached distribution: greenlet==3.3.2
+DEBUG Registry requirement already cached: h11==0.16.0
+DEBUG Registry requirement already cached: markupsafe==3.0.3
+DEBUG Registry requirement already cached: prompt-toolkit==3.0.52
+DEBUG Registry requirement already cached: amqp==5.3.1
+DEBUG Registry requirement already cached: wcwidth==0.6.0
+DEBUG Acquired exclusive lock for `/home/priyanshu/.cache/uv/sdists-v9/editable/c246d19fef61624b`
+DEBUG Computed cache info: Timestamp(SystemTime { tv_sec: 1772194124, tv_nsec: 142231005 }), None, None, {}, {"src": None}. Most recently modified: pyproject.toml
+   Building vt-backend @ file:///home/priyanshu/projects/vt/backend
+DEBUG Building: vt-backend @ file:///home/priyanshu/projects/vt/backend
+DEBUG Found fresh response for: https://files.pythonhosted.org/packages/4b/33/b5db29a6c00eb8f50708110d8d453747ca125c8b805bc437b289dbdcc057/opencv_python_headless-4.13.0.92-cp37-abi3-manylinux_2_28_x86_64.whl
+DEBUG Sending fresh GET request for: https://files.pythonhosted.org/packages/4b/33/b5db29a6c00eb8f50708110d8d453747ca125c8b805bc437b289dbdcc057/opencv_python_headless-4.13.0.92-cp37-abi3-manylinux_2_28_x86_64.whl
+DEBUG Found fresh response for: https://files.pythonhosted.org/packages/04/dc/46066ce18d01645541f0186877377b9371b8fa8017fa8262002b4ef22612/numpy-2.4.2-cp313-cp313-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl
+DEBUG Sending fresh GET request for: https://files.pythonhosted.org/packages/04/dc/46066ce18d01645541f0186877377b9371b8fa8017fa8262002b4ef22612/numpy-2.4.2-cp313-cp313-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl
+DEBUG Found fresh response for: https://files.pythonhosted.org/packages/bc/47/e35f788047c91110f48703a6254e5c84e33111b3291f7b57a653ca00accf/botocore-1.34.162-py3-none-any.whl
+DEBUG Sending fresh GET request for: https://files.pythonhosted.org/packages/bc/47/e35f788047c91110f48703a6254e5c84e33111b3291f7b57a653ca00accf/botocore-1.34.162-py3-none-any.whl
+DEBUG Found fresh response for: https://files.pythonhosted.org/packages/91/23/73244e5feb55b5ca109cede6e97f32ef45189f0fdac4c80d75c99862729d/psycopg_binary-3.3.3-cp313-cp313-manylinux2014_x86_64.manylinux_2_17_x86_64.whl
+DEBUG Sending fresh GET request for: https://files.pythonhosted.org/packages/91/23/73244e5feb55b5ca109cede6e97f32ef45189f0fdac4c80d75c99862729d/psycopg_binary-3.3.3-cp313-cp313-manylinux2014_x86_64.manylinux_2_17_x86_64.whl
+DEBUG No cache entry for: https://files.pythonhosted.org/packages/c7/21/705964c7812476f378728bdf590ca4b771ec72385c533964653c68e86bdc/pygments-2.19.2-py3-none-any.whl
+DEBUG Sending fresh GET request for: https://files.pythonhosted.org/packages/c7/21/705964c7812476f378728bdf590ca4b771ec72385c533964653c68e86bdc/pygments-2.19.2-py3-none-any.whl
+DEBUG Found fresh response for: https://files.pythonhosted.org/packages/91/b1/bd793ddb34345d1ed43b13ab2d88c95d7d4eb2e28f5b5a99128b9cc2bca2/sqlalchemy-2.0.47-cp313-cp313-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl
+DEBUG Sending fresh GET request for: https://files.pythonhosted.org/packages/91/b1/bd793ddb34345d1ed43b13ab2d88c95d7d4eb2e28f5b5a99128b9cc2bca2/sqlalchemy-2.0.47-cp313-cp313-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl
+DEBUG Found fresh response for: https://files.pythonhosted.org/packages/7a/34/259b28ea7a2a0c904b11cd36c79b8cef8019b26ee5dbe24e73b469dea347/greenlet-3.3.2-cp313-cp313-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl
+DEBUG Sending fresh GET request for: https://files.pythonhosted.org/packages/7a/34/259b28ea7a2a0c904b11cd36c79b8cef8019b26ee5dbe24e73b469dea347/greenlet-3.3.2-cp313-cp313-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl
+DEBUG Not using uv build backend direct build of `vt-backend @ file:///home/priyanshu/projects/vt/backend`, pyproject.toml does not match: The value for `build_system.build-backend` should be `"uv_build"`, not `"hatchling.build"`
+DEBUG Assessing Python executable as base candidate: /home/priyanshu/.local/share/uv/python/cpython-3.13-linux-x86_64-gnu/bin/python3.13
+DEBUG Reusing existing build environment for: vt-backend @ file:///home/priyanshu/projects/vt/backend
+DEBUG No workspace root found, using project root
+DEBUG Assessing Python executable as base candidate: /home/priyanshu/.local/share/uv/python/cpython-3.13-linux-x86_64-gnu/bin/python3.13
+DEBUG Using base executable for virtual environment: /home/priyanshu/.local/share/uv/python/cpython-3.13-linux-x86_64-gnu/bin/python3.13
+DEBUG Resolving build requirements
+DEBUG Solving with installed Python version: 3.13.12
+DEBUG Solving with target Python version: >=3.13.12
+DEBUG Adding direct dependency: hatchling*
+DEBUG Found fresh response for: https://pypi.org/simple/hatchling/
+DEBUG Searching for a compatible version of hatchling (*)
+DEBUG Selecting: hatchling==1.29.0 [compatible] (hatchling-1.29.0-py3-none-any.whl)
+DEBUG Found fresh response for: https://files.pythonhosted.org/packages/d3/8a/44032265776062a89171285ede55a0bdaadc8ac00f27f0512a71a9e3e1c8/hatchling-1.29.0-py3-none-any.whl.metadata
+DEBUG Adding transitive dependency for hatchling==1.29.0: packaging>=24.2
+DEBUG Adding transitive dependency for hatchling==1.29.0: pathspec>=0.10.1
+DEBUG Adding transitive dependency for hatchling==1.29.0: pluggy>=1.0.0
+DEBUG Adding transitive dependency for hatchling==1.29.0: trove-classifiers*
+DEBUG Found fresh response for: https://pypi.org/simple/packaging/
+DEBUG Found fresh response for: https://pypi.org/simple/pathspec/
+DEBUG Searching for a compatible version of packaging (>=24.2)
+DEBUG Selecting: packaging==26.0 [compatible] (packaging-26.0-py3-none-any.whl)
+DEBUG Found fresh response for: https://pypi.org/simple/pluggy/
+DEBUG Found fresh response for: https://pypi.org/simple/trove-classifiers/
+DEBUG Found fresh response for: https://files.pythonhosted.org/packages/ef/3c/2c197d226f9ea224a9ab8d197933f9da0ae0aac5b6e0f884e2b8d9c8e9f7/pathspec-1.0.4-py3-none-any.whl.metadata
+DEBUG Found fresh response for: https://files.pythonhosted.org/packages/b7/b9/c538f279a4e237a006a2c98387d081e9eb060d203d8ed34467cc0f0b9b53/packaging-26.0-py3-none-any.whl.metadata
+DEBUG Searching for a compatible version of pathspec (>=0.10.1)
+DEBUG Selecting: pathspec==1.0.4 [compatible] (pathspec-1.0.4-py3-none-any.whl)
+DEBUG Found fresh response for: https://files.pythonhosted.org/packages/54/20/4d324d65cc6d9205fabedc306948156824eb9f0ee1633355a8f7ec5c66bf/pluggy-1.6.0-py3-none-any.whl.metadata
+DEBUG Searching for a compatible version of pluggy (>=1.0.0)
+DEBUG Selecting: pluggy==1.6.0 [compatible] (pluggy-1.6.0-py3-none-any.whl)
+DEBUG Found fresh response for: https://files.pythonhosted.org/packages/bb/4a/2e5583e544bc437d5e8e54b47db87430df9031b29b48d17f26d129fa60c0/trove_classifiers-2026.1.14.14-py3-none-any.whl.metadata
+DEBUG Searching for a compatible version of trove-classifiers (*)
+DEBUG Selecting: trove-classifiers==2026.1.14.14 [compatible] (trove_classifiers-2026.1.14.14-py3-none-any.whl)
+DEBUG Tried 5 versions: hatchling 1, packaging 1, pathspec 1, pluggy 1, trove-classifiers 1
+DEBUG marker environment resolution took 0.001s
+DEBUG Installing in pluggy==1.6.0, hatchling==1.29.0, trove-classifiers==2026.1.14.14, packaging==26.0, pathspec==1.0.4 in /home/priyanshu/.cache/uv/builds-v0/.tmpsHjvzY
+DEBUG Registry requirement already cached: pluggy==1.6.0
+DEBUG Registry requirement already cached: hatchling==1.29.0
+DEBUG Registry requirement already cached: trove-classifiers==2026.1.14.14
+DEBUG Registry requirement already cached: packaging==26.0
+DEBUG Registry requirement already cached: pathspec==1.0.4
+DEBUG Installing build requirements: pluggy==1.6.0, hatchling==1.29.0, trove-classifiers==2026.1.14.14, packaging==26.0, pathspec==1.0.4
+DEBUG Creating PEP 517 build environment
+DEBUG Calling `hatchling.build.get_requires_for_build_editable()`
+Downloading psycopg-binary (4.9MiB)
+Downloading sqlalchemy (3.1MiB)
+Downloading opencv-python-headless (57.6MiB)
+DEBUG No workspace root found, using project root
+DEBUG Installing extra requirements for build backend
+DEBUG Solving with installed Python version: 3.13.12
+DEBUG Solving with target Python version: >=3.13.12
+DEBUG Adding direct dependency: hatchling*
+DEBUG Adding direct dependency: editables>=0.3, <1.dev0
+DEBUG Searching for a compatible version of hatchling (*)
+DEBUG Selecting: hatchling==1.29.0 [compatible] (hatchling-1.29.0-py3-none-any.whl)
+DEBUG Adding transitive dependency for hatchling==1.29.0: packaging>=24.2
+DEBUG Adding transitive dependency for hatchling==1.29.0: pathspec>=0.10.1
+DEBUG Adding transitive dependency for hatchling==1.29.0: pluggy>=1.0.0
+DEBUG Adding transitive dependency for hatchling==1.29.0: trove-classifiers*
+DEBUG Found fresh response for: https://pypi.org/simple/editables/
+DEBUG Searching for a compatible version of editables (>=0.3, <1.dev0)
+DEBUG Selecting: editables==0.5 [compatible] (editables-0.5-py3-none-any.whl)
+DEBUG Found fresh response for: https://files.pythonhosted.org/packages/6b/be/0f2f4a5e8adc114a02b63d92bf8edbfa24db6fc602fca83c885af2479e0e/editables-0.5-py3-none-any.whl.metadata
+DEBUG Searching for a compatible version of packaging (>=24.2)
+DEBUG Selecting: packaging==26.0 [compatible] (packaging-26.0-py3-none-any.whl)
+DEBUG Searching for a compatible version of pathspec (>=0.10.1)
+DEBUG Selecting: pathspec==1.0.4 [compatible] (pathspec-1.0.4-py3-none-any.whl)
+DEBUG Searching for a compatible version of pluggy (>=1.0.0)
+DEBUG Selecting: pluggy==1.6.0 [compatible] (pluggy-1.6.0-py3-none-any.whl)
+DEBUG Searching for a compatible version of trove-classifiers (*)
+DEBUG Selecting: trove-classifiers==2026.1.14.14 [compatible] (trove_classifiers-2026.1.14.14-py3-none-any.whl)
+DEBUG Tried 6 versions: editables 1, hatchling 1, packaging 1, pathspec 1, pluggy 1, trove-classifiers 1
+DEBUG marker environment resolution took 0.001s
+DEBUG Installing in pluggy==1.6.0, hatchling==1.29.0, editables==0.5, packaging==26.0, trove-classifiers==2026.1.14.14, pathspec==1.0.4 in /home/priyanshu/.cache/uv/builds-v0/.tmpsHjvzY
+DEBUG Requirement already installed: pluggy==1.6.0
+DEBUG Requirement already installed: hatchling==1.29.0
+DEBUG Registry requirement already cached: editables==0.5
+DEBUG Requirement already installed: packaging==26.0
+DEBUG Requirement already installed: trove-classifiers==2026.1.14.14
+DEBUG Requirement already installed: pathspec==1.0.4
+DEBUG Installing build requirement: editables==0.5
+DEBUG Calling `hatchling.build.build_editable("/home/priyanshu/.cache/uv/builds-v0/.tmpqq7s0f", {}, None)`
+Downloading pygments (1.2MiB)
+Downloading botocore (11.9MiB)
+Downloading numpy (15.8MiB)
+DEBUG Traceback (most recent call last):
+DEBUG   File "<string>", line 11, in <module>
+DEBUG     wheel_filename = backend.build_editable("/home/priyanshu/.cache/uv/builds-v0/.tmpqq7s0f", {}, None)
+DEBUG   File "/home/priyanshu/.cache/uv/builds-v0/.tmpsHjvzY/lib/python3.13/site-packages/hatchling/build.py", line 83, in build_editable
+DEBUG     return os.path.basename(next(builder.build(directory=wheel_directory, versions=["editable"])))
+DEBUG                             ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+DEBUG   File "/home/priyanshu/.cache/uv/builds-v0/.tmpsHjvzY/lib/python3.13/site-packages/hatchling/builders/plugin/interface.py", line 157, in build
+DEBUG     artifact = version_api[version](directory, **build_data)
+DEBUG   File "/home/priyanshu/.cache/uv/builds-v0/.tmpsHjvzY/lib/python3.13/site-packages/hatchling/builders/wheel.py", line 524, in build_editable
+DEBUG     return self.build_editable_detection(directory, **build_data)
+DEBUG            ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+DEBUG   File "/home/priyanshu/.cache/uv/builds-v0/.tmpsHjvzY/lib/python3.13/site-packages/hatchling/builders/wheel.py", line 536, in build_editable_detection
+DEBUG     for included_file in self.recurse_selected_project_files():
+DEBUG                          ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+DEBUG   File "/home/priyanshu/.cache/uv/builds-v0/.tmpsHjvzY/lib/python3.13/site-packages/hatchling/builders/plugin/interface.py", line 182, in recurse_selected_project_files
+DEBUG     if self.config.only_include:
+DEBUG        ^^^^^^^^^^^^^^^^^^^^^^^^
+DEBUG   File "/home/priyanshu/.local/share/uv/python/cpython-3.13.12-linux-x86_64-gnu/lib/python3.13/functools.py", line 1025, in __get__
+DEBUG     val = self.func(instance)
+DEBUG   File "/home/priyanshu/.cache/uv/builds-v0/.tmpsHjvzY/lib/python3.13/site-packages/hatchling/builders/config.py", line 715, in only_include
+DEBUG     only_include = only_include_config.get("only-include", self.default_only_include()) or self.packages
+DEBUG                                                            ~~~~~~~~~~~~~~~~~~~~~~~~~^^
+DEBUG   File "/home/priyanshu/.cache/uv/builds-v0/.tmpsHjvzY/lib/python3.13/site-packages/hatchling/builders/wheel.py", line 270, in default_only_include
+DEBUG     return self.default_file_selection_options.only_include
+DEBUG            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+DEBUG   File "/home/priyanshu/.local/share/uv/python/cpython-3.13.12-linux-x86_64-gnu/lib/python3.13/functools.py", line 1025, in __get__
+DEBUG     val = self.func(instance)
+DEBUG   File "/home/priyanshu/.cache/uv/builds-v0/.tmpsHjvzY/lib/python3.13/site-packages/hatchling/builders/wheel.py", line 258, in default_file_selection_options
+DEBUG     raise ValueError(message)
+DEBUG ValueError: Unable to determine which files to ship inside the wheel using the following heuristics: https://hatch.pypa.io/latest/plugins/builder/wheel/#default-file-selection
+DEBUG 
+DEBUG The most likely cause of this is that there is no directory that matches the name of your project (vt_backend).
+DEBUG 
+DEBUG At least one file selection option must be defined in the `tool.hatch.build.targets.wheel` table, see: https://hatch.pypa.io/latest/config/build/
+DEBUG 
+DEBUG As an example, if you intend to ship a directory named `foo` that resides within a `src` directory located at the root of your project, you can define the following:
+DEBUG 
+DEBUG [tool.hatch.build.targets.wheel]
+DEBUG packages = ["src/foo"]
+DEBUG Released lock at `/home/priyanshu/.cache/uv/sdists-v9/editable/c246d19fef61624b/.lock`
+  × Failed to build
+  │ `vt-backend @
+  │ file:///home/priyanshu/projects/vt/backend`
+  ├─▶ The build
+  │   backend
+  │   returned an
+  │   error
+  ╰─▶ Call to
+      `hatchling.build.build_editable`
+      failed (exit
+      status: 1)
+
+      [stderr]
+      Traceback
+      (most recent
+      call last):
+        File
+      "<string>",
+      line 11, in
+      <module>
+      
+      wheel_filename
+      =
+      backend.build_editable("/home/priyanshu/.cache/uv/builds-v0/.tmpqq7s0f",
+      {}, None)
+        File
+      "/home/priyanshu/.cache/uv/builds-v0/.tmpsHjvzY/lib/python3.13/site-packages/hatchling/build.py",
+      line 83, in
+      build_editable
+          return
+      os.path.basename(next(builder.build(directory=wheel_directory,
+      versions=["editable"])))
+      
+      ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        File
+      "/home/priyanshu/.cache/uv/builds-v0/.tmpsHjvzY/lib/python3.13/site-packages/hatchling/builders/plugin/interface.py",
+      line 157, in
+      build
+          artifact
+      =
+      version_api[version](directory,
+      **build_data)
+        File
+      "/home/priyanshu/.cache/uv/builds-v0/.tmpsHjvzY/lib/python3.13/site-packages/hatchling/builders/wheel.py",
+      line 524, in
+      build_editable
+          return
+      self.build_editable_detection(directory,
+      **build_data)
+      
+      ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+        File
+      "/home/priyanshu/.cache/uv/builds-v0/.tmpsHjvzY/lib/python3.13/site-packages/hatchling/builders/wheel.py",
+      line 536, in
+      build_editable_detection
+          for
+      included_file
+      in
+      self.recurse_selected_project_files():
+      
+      ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+        File
+      "/home/priyanshu/.cache/uv/builds-v0/.tmpsHjvzY/lib/python3.13/site-packages/hatchling/builders/plugin/interface.py",
+      line 182, in
+      recurse_selected_project_files
+          if
+      self.config.only_include:
+      
+      ^^^^^^^^^^^^^^^^^^^^^^^^
+        File
+      "/home/priyanshu/.local/share/uv/python/cpython-3.13.12-linux-x86_64-gnu/lib/python3.13/functools.py",
+      line 1025, in
+      __get__
+          val =
+      self.func(instance)
+        File
+      "/home/priyanshu/.cache/uv/builds-v0/.tmpsHjvzY/lib/python3.13/site-packages/hatchling/builders/config.py",
+      line 715, in
+      only_include
+      
+      only_include
+      =
+      only_include_config.get("only-include",
+      self.default_only_include())
+      or
+      self.packages
+      
+      ~~~~~~~~~~~~~~~~~~~~~~~~~^^
+        File
+      "/home/priyanshu/.cache/uv/builds-v0/.tmpsHjvzY/lib/python3.13/site-packages/hatchling/builders/wheel.py",
+      line 270, in
+      default_only_include
+          return
+      self.default_file_selection_options.only_include
+      
+      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        File
+      "/home/priyanshu/.local/share/uv/python/cpython-3.13.12-linux-x86_64-gnu/lib/python3.13/functools.py",
+      line 1025, in
+      __get__
+          val =
+      self.func(instance)
+        File
+      "/home/priyanshu/.cache/uv/builds-v0/.tmpsHjvzY/lib/python3.13/site-packages/hatchling/builders/wheel.py",
+      line 258, in
+      default_file_selection_options
+          raise
+      ValueError(message)
+      ValueError:
+      Unable to
+      determine
+      which files
+      to ship
+      inside the
+      wheel using
+      the following
+      heuristics:
+      https://hatch.pypa.io/latest/plugins/builder/wheel/#default-file-selection
+
+      The most
+      likely cause
+      of this is
+      that there is
+      no directory
+      that matches
+      the name of
+      your project
+      (vt_backend).
+
+      At least
+      one file
+      selection
+      option must
+      be defined
+      in the
+      `tool.hatch.build.targets.wheel`
+      table, see:
+      https://hatch.pypa.io/latest/config/build/
+
+      As an
+      example, if
+      you intend
+      to ship a
+      directory
+      named `foo`
+      that resides
+      within
+      a `src`
+      directory
+      located at
+      the root of
+      your project,
+      you can
+      define the
+      following:
+
+      [tool.hatch.build.targets.wheel]
+      packages =
+      ["src/foo"]
+
+      hint: This
+      usually
+      indicates a
+      problem with
+      the package
+      or the build
+      environment.
+DEBUG Released lock at `/home/priyanshu/projects/vt/backend/.venv/.lock`
+DEBUG Released lock at `/home/priyanshu/.cache/uv/.lock`

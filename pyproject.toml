@@ -1,0 +1,31 @@
+[project]
+name = "vt-backend"
+version = "0.1.0"
+description = "Virtual Try-On Backend System"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "fastapi",
+    "uvicorn",
+    "pydantic",
+    "pydantic-settings",
+    "sqlalchemy",
+    "alembic",
+    "psycopg[binary]",
+    "celery==5.3.6",
+    "redis==5.0.1",
+    "python-multipart==0.0.6",
+    "opencv-python-headless",
+    "numpy",
+    "python-dotenv==1.0.0",
+    "gunicorn==21.2.0",
+    "boto3==1.34.14",
+    "httpx==0.25.2",
+    "pytest",
+    "requests",
+    "cloudinary",
+    "pillow",
+]
+
+[tool.uv]
+package = false
